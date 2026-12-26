@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <h2>Task<span>Flow.</span></h2>
+        <p>Organize your day, achieve your goals.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="todo-card">
+
+            <div class="heading">
+                <p class="tag">MY PRODUCTIVITY</p>
+                <h1>My Tasks</h1>
+                <p>Manage your daily activities.</p>
+            </div>
+
+            <!-- Add Task Form -->
+
+            <form id="form" class="task-form">
+
+                <input
+                    type="text"
+                    id="text"
+                    placeholder="What needs to be done?"
+                    autocomplete="off"
+                    maxlength="120"
+                >
+
+                <button type="submit" class="add-btn">
+                    + Add Task
+                </button>
+
+            </form>
+
+            <!-- Task Counter -->
+
+            <div class="task-info">
+                <p id="count">0 tasks left</p>
+                <p id="total">0 total tasks</p>
+            </div>
+
+            <!-- Filters -->
+
+            <div class="filters">
+
+                <button class="filter active" data-filter="all">
+                    All
+                </button>
+
+                <button class="filter" data-filter="active">
+                    Active
+                </button>
+
+                <button class="filter" data-filter="done">
+                    Completed
+                </button>
+
+            </div>
+
+            <!-- Task List -->
+
+            <ul id="list" class="task-list"></ul>
+
+            <p id="empty" class="empty-message">
+                No tasks yet. Add your first task!
+            </p>
+
+            <!-- Clear Completed -->
+
+            <button id="clear" class="clear-btn">
+                Clear Completed Tasks
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Tarun Karthick G | Smart Task Manager</p>
+    </footer>
+
+</body>
+</html>
